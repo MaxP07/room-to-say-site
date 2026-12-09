@@ -143,3 +143,37 @@ h1 { font-size: clamp(54px, 6.2vw, 80px); line-height: 1.06; letter-spacing: -3.
   :lang(pl) .prompt-sheet:before { content: 'Room to Say — Przygotowanie do wizyty'; }
   :lang(pl) .prompt-footer:after { content: ' • Przygotuj się. Poczuj wsparcie. Daj się usłyszeć.'; }
 }
+
+/* V2 care profiles: extends the established ocean/mist design. */
+.v2-ready .hero h1 { font-size:clamp(38px,4.2vw,58px); line-height:1.12; letter-spacing:-2px; text-wrap:balance; }
+.v2-ready .intro { max-width:540px; }
+.v2-ready .hero .eyebrow { font-size:12px; letter-spacing:.08em; line-height:1.5; }
+.v2-ready .button,.v2-ready .text-link { font-size:16px; }
+.v2-ready .steps p,.v2-ready .home-faq details p,.v2-ready .beta-card p,.v2-ready .document p,.v2-ready .document li { font-size:16px; }
+.v2-ready .hero-art.care-preview { min-height:570px; padding:24px 12px 38px; display:flex; flex-direction:column; align-items:center; justify-content:center; transform:none; }
+.care-preview .orbit { inset:50px 0 auto; width:100%; height:440px; }
+.care-preview-panel { position:relative; z-index:1; width:min(390px,100%); background:linear-gradient(145deg,#fff,#f2f8f9); border:1px solid #cfdee5; border-radius:30px; padding:28px; box-shadow:0 20px 60px #285c8210; }
+.profile-tools { font-size:16px; line-height:1.7; margin:24px 0; max-width:900px; }
+.care-preview-brand { display:flex; align-items:center; gap:10px; font-size:20px; font-weight:600; margin-bottom:20px; }
+.care-preview-brand img { border-radius:10px; }
+.care-preview-panel .eyebrow { margin-bottom:12px; font-size:11px; }
+.care-preview-panel h2 { font-size:32px; line-height:1.15; letter-spacing:-1px; margin-bottom:24px; }
+.care-person { display:flex; gap:14px; align-items:center; background:#fff; border:1px solid #dfe9ee; border-radius:18px; padding:15px; margin-bottom:10px; }
+.care-avatar { flex-shrink:0; width:44px; height:44px; display:grid; place-items:center; background:#d5ede8; color:#173d59; border-radius:50%; font-size:18px; font-weight:600; }
+.care-avatar-alt { background:#e2edf4; }
+.care-person strong,.care-person div>span { display:block; }
+.care-person div>span { font-size:14px; color:#526f85; line-height:1.5; }
+.care-thought { background:#e3f2ee; border-radius:18px; padding:18px; margin-top:22px; }
+.care-thought>span { font-size:10px; letter-spacing:.06em; font-weight:600; }
+.care-thought p { margin:8px 0 0; font-size:18px; line-height:1.5; }
+.care-concept-caption { position:relative; margin:18px 0 0; max-width:370px; text-align:center; font-size:12px; color:#526f85; line-height:1.5; }
+.v2-section { border-top:1px solid #dce8ed; }
+.v2-section .eyebrow { font-size:12px; line-height:1.5; }
+.care-access { background:#e4f2ee; border-radius:22px; padding:24px 28px; margin-top:24px; }
+.care-access h3 { margin:0 0 8px; font-size:20px; }
+.care-access p { margin:0; max-width:870px; font-size:16px; color:#36566c; }
+.v2-help { font-size:16px; margin:22px 0 0; }
+.version-guidance { padding:24px; border:1px solid #cadddf; border-radius:22px; background:#edf6f3; margin:30px 0; scroll-margin-top:24px; }
+.document .version-guidance h2 { margin-top:0; }
+.document h3 { font-size:20px; line-height:1.35; margin-top:24px; }
+@media(max-width:700px) { .v2-ready .hero h1 { font-size:clamp(34px,8.5vw,44px); letter-spacing:-1.3px; } .v2-ready .hero-art.care-preview { min-height:0; padding:4px 0 20px; } .care-preview-panel { padding:23px; } .care-preview-panel h2 { font-size:29px; } .care-access,.version-guidance { padding:22px; } }
